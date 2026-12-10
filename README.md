@@ -1,16 +1,9 @@
-# Chess
+# Chess — Native Android
 
-Android wrapper for the Chess web application.
+Полноценное Android-приложение на Java: интерфейс построен на Android Views, шахматная доска рисуется через Canvas. WebView и HTML-версия удалены из APK.
 
-## Build
+## Сборка
+GitHub Actions автоматически собирает debug APK при push в main.
 
-The GitHub Actions workflow builds a debug APK on every push to `main` and can also be started manually.
-
-Download the APK from the **Android APK** workflow run under **Artifacts**.
-
-## Requirements
-
-- Android 6.0 (API 23) or newer
-- Internet connection for chess rules module, matchmaking and WebRTC peer-to-peer games
-
-The original HTML interface is bundled locally in the APK and opened through AndroidX WebKit's HTTPS asset origin. Network modules and peer-to-peer signaling still require internet access.
+## Текущее состояние
+Реализованы нативное меню, выбор контроля времени, локальная игра на одном устройстве, отрисовка доски, базовая проверка легальности ходов, шах/мат/пат, настройки доски, правила и список завершённых партий. Сетевой P2P-модуль и часть специальных шахматных правил ещё требуют переноса.
